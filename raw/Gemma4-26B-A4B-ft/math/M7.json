@@ -1,0 +1,15 @@
+{
+ "content": "",
+ "error": "<HTTPError 500: 'Internal Server Error'>",
+ "model": "Gemma4-26B-A4B-ft",
+ "ollama_tag": "gemma4-26b-a4b:sft",
+ "task": "math",
+ "id": "M7",
+ "prompt": "Model the vocal tract as a uniform tube closed at the glottis and open at the lips, length 17.5 cm, speed of sound 350 m/s. What is F2 in Hz?\n\nShow your working briefly. On the last line write only: ANSWER: <number>",
+ "options": {
+  "num_ctx": 20480,
+  "num_predict": 16384,
+  "seed": 42
+ },
+ "time": "2026-12-14 20:25:47"
+}

@@ -1,0 +1,5 @@
+{
+ "returncode": 255,
+ "stderr": "Error: Unknown function «script_directory$» in formula.\nScript line 4 not performed or completed:\n« script_dir$ = script_directory$() »\nScript “~/AI-Hub/test1/work/Qwen3.6-35B-A3B-ft/praat/script.praat” not completed.\nPraat: script command <<script.praat>> not completed.\n\n",
+ "stdout": ""
+}

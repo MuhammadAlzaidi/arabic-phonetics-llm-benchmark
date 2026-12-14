@@ -1,0 +1,31 @@
+model,arabic,valid,template_ok,note
+Qwen4-35B-A3B,خال,1,1,
+Qwen4-35B-A3B,نور,1,1,
+Qwen4-35B-A3B,كبير,1,1,
+Qwen4-35B-A3B,قديم,1,1,
+Qwen4-35B-A3B,سعيد,1,1,
+Qwen4-35B-A3B,عميق,1,1,
+Qwen4-35B-A3B,بيت,1,1,valid in Najdi (monophthongised ay > eː)
+Qwen4-35B-A3B,عين,1,1,valid in Najdi (monophthongised ay > eː)
+Qwen4-35B-A3B,زيت,1,1,valid in Najdi (monophthongised ay > eː)
+Qwen4-35B-A3B,خير,1,1,valid in Najdi (monophthongised ay > eː)
+Qwen3.6-35B-A3B-ft,كتاب,1,1,
+Qwen3.6-35B-A3B-ft,سماء,1,1,
+Qwen3.6-35B-A3B-ft,جميل,1,1,
+Qwen3.6-35B-A3B-ft,بعيد,1,1,
+Qwen3.6-35B-A3B-ft,بليغ,1,1,
+Qwen3.6-35B-A3B-ft,حقيق,1,1,
+Qwen3.6-35B-A3B-ft,كريم,1,1,
+Qwen3.6-35B-A3B-ft,شريف,1,1,
+Qwen3.6-35B-A3B-ft,عظيم,1,1,IPA error: ɮ for ðˤ
+Qwen3.6-35B-A3B-ft,صريح,1,1,IPA error: s for sˤ
+Gemma4-31B-ft,كتاب,1,1,
+Gemma4-31B-ft,باب,1,1,
+Gemma4-31B-ft,امتحان,1,0,template should be CVC.CV.CVVC (initial ʔ)
+Gemma4-31B-ft,ميزان,1,0,template should be CVV.CVVC
+Gemma4-31B-ft,بيان,1,1,
+Gemma4-31B-ft,قانون,1,0,template should be CVV.CVVC
+Gemma4-31B-ft,سكون,1,1,
+Gemma4-31B-ft,حليب,1,1,
+Gemma4-31B-ft,طيار,1,0,template should be CVC.CVVC (geminate jj)
+Gemma4-31B-ft,خياط,1,0,template should be CVC.CVVC (geminate jj)

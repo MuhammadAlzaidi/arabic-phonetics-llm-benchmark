@@ -1,0 +1,19 @@
+{
+ "content": "Given:\nMinimum $F_0 = 180\\text{ Hz}$\nMaximum $F_0 = 260\\text{ Hz}$\n\nCalculation:\n1. Ratio = $260 / 180 \\approx 1.4444$\n2. $\\log_2(1.4444) \\approx 0.531$\n3. Semitones = $12 \\times 0.531 \\approx 6.37$\n\nANSWER: 6.37",
+ "thinking_chars": 858,
+ "eval_count": 603,
+ "eval_s": 9.335478,
+ "wall_s": 9.56,
+ "done_reason": "stop",
+ "model": "Gemma4-31B-ft",
+ "ollama_tag": "gemma4-31b:sft",
+ "task": "math",
+ "id": "M4",
+ "prompt": "In a stressed syllable F0 rises from a minimum of 180 Hz to a maximum of 260 Hz. What is the F0 excursion size in semitones (12·log2(max/min))?\n\nShow your working briefly. On the last line write only: ANSWER: <number>",
+ "options": {
+  "num_ctx": 20480,
+  "num_predict": 16384,
+  "seed": 42
+ },
+ "time": "2026-12-14 18:54:30"
+}

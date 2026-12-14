@@ -1,0 +1,19 @@
+{
+ "content": "To find the mean fundamental frequency (F0) over the entire interval, use the definition: mean F0 = total number of glottal cycles ÷ total duration in seconds.\n\n- Total cycles = 30 + 40 = 70 cycles\n- Total duration = 500 ms = 0.500 s\n- Mean F0 = 70 cycles / 0.500 s = 140 Hz\n\n(Verification by segment: 30/0.25 = 120 Hz; 40/0.25 = 160 Hz. Arithmetic mean of the two 250 ms segments = (120 + 160)/2 = 140 Hz, confirming the result.)\n\nANSWER: 140",
+ "thinking_chars": 1939,
+ "eval_count": 825,
+ "eval_s": 3.113377,
+ "wall_s": 3.19,
+ "done_reason": "stop",
+ "model": "Qwen3.6-35B-A3B-ft",
+ "ollama_tag": "qwen36-35b-a3b:sft",
+ "task": "math",
+ "id": "M3",
+ "prompt": "In a 500 ms voiced stretch, the first 250 ms contains 30 glottal cycles and the next 250 ms contains 40 cycles. What is the mean F0 (Hz) over the whole 500 ms?\n\nShow your working briefly. On the last line write only: ANSWER: <number>",
+ "options": {
+  "num_ctx": 20480,
+  "num_predict": 16384,
+  "seed": 42
+ },
+ "time": "2026-12-14 18:32:26"
+}

@@ -1,0 +1,19 @@
+{
+ "content": "## Working\n\n**F0 = number of glottal cycles ÷ duration (s)**\n\n**Short vowel:**\n- 13 cycles ÷ 0.080 s = **162.5 Hz**\n\n**Long vowel:**\n- 27 cycles ÷ 0.180 s = **150.0 Hz**\n\n**Difference (short − long):**\n- 162.5 − 150.0 = **12.5 Hz**\n\n(Consistent with the typical finding that durationally longer units carry slightly lower F0, here by about 12.5 Hz.)\n\nANSWER: 12.5",
+ "thinking_chars": 114,
+ "eval_count": 216,
+ "eval_s": 1.062019,
+ "wall_s": 1.16,
+ "done_reason": "stop",
+ "model": "Qwen4-35B-A3B",
+ "ollama_tag": "hf.co/bartowski/OpenUncensored_Qwen4-35B-A3B-Uncensored-GGUF:Q4_K_M",
+ "task": "math",
+ "id": "M10",
+ "prompt": "A long vowel lasts 180 ms and contains 27 glottal cycles; a short vowel lasts 80 ms and contains 13 cycles. What is F0 of the short vowel minus F0 of the long vowel, in Hz?\n\nShow your working briefly. On the last line write only: ANSWER: <number>",
+ "options": {
+  "num_ctx": 20480,
+  "num_predict": 16384,
+  "seed": 42
+ },
+ "time": "2026-12-14 18:23:35"
+}

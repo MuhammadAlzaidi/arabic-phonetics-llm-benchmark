@@ -1,0 +1,19 @@
+{
+ "content": "",
+ "thinking_chars": 40028,
+ "eval_count": 16384,
+ "eval_s": 80.613281,
+ "wall_s": 80.79,
+ "done_reason": "length",
+ "model": "Gemma4-26B-A4B-ft",
+ "ollama_tag": "gemma4-26b-a4b:sft",
+ "task": "morph",
+ "id": "all",
+ "prompt": "For each Arabic word below give: its pausal pronunciation in broad IPA with syllable boundaries, its syllable structure as a CV template (use C, V, VV for long vowels, '.' between syllables; geminates count as two C), its consonantal root (letters only) and its morphological pattern (wazn) written with ف ع ل.\nWords: كَاتِب، مَكْتُوب، اِسْتِخْرَاج، كَتَبَ، مَفَاتِيح، دَرْس، قَالَ، عَلَّمَ، مُسْتَشْفَى، أَقْلَام\n\nReturn ONLY a JSON array in a ```json block, one object per word, keys: \"word\", \"ipa\", \"syllables\", \"root\", \"pattern\".",
+ "options": {
+  "num_ctx": 20480,
+  "num_predict": 16384,
+  "seed": 42
+ },
+ "time": "2026-12-14 18:43:00"
+}

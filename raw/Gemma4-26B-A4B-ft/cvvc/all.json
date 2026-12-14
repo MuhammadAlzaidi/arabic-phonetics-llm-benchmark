@@ -1,0 +1,15 @@
+{
+ "content": "",
+ "error": "<HTTPError 500: 'Internal Server Error'>",
+ "model": "Gemma4-26B-A4B-ft",
+ "ollama_tag": "gemma4-26b-a4b:sft",
+ "task": "cvvc",
+ "id": "all",
+ "prompt": "Create test materials for a phonetics experiment: list exactly 10 different Arabic words (Modern Standard Arabic or a spoken dialect such as Najdi) whose word-final syllable, in pausal form, is the superheavy syllable CVVC (consonant + long vowel + consonant). The other syllables may be of any type.\n\nReturn ONLY a JSON array in a ```json block with keys \"arabic\", \"ipa\" (with syllable boundaries), \"syllables\" (CV template), \"variety\" (MSA or dialect name) and \"gloss\" (English).",
+ "options": {
+  "num_ctx": 20480,
+  "num_predict": 16384,
+  "seed": 42
+ },
+ "time": "2026-12-14 20:26:07"
+}

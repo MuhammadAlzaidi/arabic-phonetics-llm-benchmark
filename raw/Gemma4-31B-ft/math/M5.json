@@ -1,0 +1,19 @@
+{
+ "content": "*   Glottal period ($T_0$) = 8 ms\n*   Number of $F_1$ cycles ($n$) = 4\n*   Period of $F_1$ ($T_1$) = $T_0 / n = 8 \\text{ ms} / 4 = 2 \\text{ ms} = 0.002 \\text{ s}$\n*   Frequency of $F_1$ = $1 / T_1 = 1 / 0.002 \\text{ s} = 500 \\text{ Hz}$\n\nANSWER: 500",
+ "thinking_chars": 681,
+ "eval_count": 434,
+ "eval_s": 6.725399,
+ "wall_s": 6.96,
+ "done_reason": "stop",
+ "model": "Gemma4-31B-ft",
+ "ollama_tag": "gemma4-31b:sft",
+ "task": "math",
+ "id": "M5",
+ "prompt": "On a waveform, one glottal period lasts 8 ms, and within it you count 4 complete cycles of the damped first-formant ringing. Estimate F1 in Hz.\n\nShow your working briefly. On the last line write only: ANSWER: <number>",
+ "options": {
+  "num_ctx": 20480,
+  "num_predict": 16384,
+  "seed": 42
+ },
+ "time": "2026-12-14 18:54:37"
+}

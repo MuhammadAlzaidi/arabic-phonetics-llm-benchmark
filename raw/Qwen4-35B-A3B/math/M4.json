@@ -1,0 +1,19 @@
+{
+ "content": "## Working\n\n**Step 1 — Ratio of frequencies**\n\n$$\\frac{f_{max}}{f_{min}} = \\frac{260}{180} = 1.4444$$\n\n**Step 2 — Convert to base‑2 logarithm**\n\n$$\\log_2(1.4444) = \\frac{\\ln 1.4444}{\\ln 2} = \\frac{0.3677}{0.6931} = 0.5305$$\n\n**Step 3 — Multiply by 12**\n\n$$ST = 12 \\times 0.5305 = 6.366$$\n\n**Interpretation:** the F0 excursion is ≈ 6.4 semitones, i.e. slightly more than a musical minor sixth — a moderate accentual/excursion size (cf. typical Arabic declarative nuclear accents of ~5–10 ST).\n\nANSWER: 6.37",
+ "thinking_chars": 139,
+ "eval_count": 331,
+ "eval_s": 1.780774,
+ "wall_s": 1.86,
+ "done_reason": "stop",
+ "model": "Qwen4-35B-A3B",
+ "ollama_tag": "hf.co/bartowski/OpenUncensored_Qwen4-35B-A3B-Uncensored-GGUF:Q4_K_M",
+ "task": "math",
+ "id": "M4",
+ "prompt": "In a stressed syllable F0 rises from a minimum of 180 Hz to a maximum of 260 Hz. What is the F0 excursion size in semitones (12·log2(max/min))?\n\nShow your working briefly. On the last line write only: ANSWER: <number>",
+ "options": {
+  "num_ctx": 20480,
+  "num_predict": 16384,
+  "seed": 42
+ },
+ "time": "2026-12-14 18:23:24"
+}

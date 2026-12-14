@@ -1,0 +1,19 @@
+{
+ "content": "To estimate F2, divide the number of cycles by the glottal period expressed in seconds:\nF2 = 7.5 cycles / 5 ms = 7.5 / 0.005 s = 1500 Hz.\nANSWER: 1500",
+ "thinking_chars": 2664,
+ "eval_count": 1004,
+ "eval_s": 3.731173,
+ "wall_s": 3.81,
+ "done_reason": "stop",
+ "model": "Qwen3.6-35B-A3B-ft",
+ "ollama_tag": "qwen36-35b-a3b:sft",
+ "task": "math",
+ "id": "M6",
+ "prompt": "Within one glottal period of 5 ms you count 7.5 cycles of the second-formant ringing. Estimate F2 in Hz.\n\nShow your working briefly. On the last line write only: ANSWER: <number>",
+ "options": {
+  "num_ctx": 20480,
+  "num_predict": 16384,
+  "seed": 42
+ },
+ "time": "2026-12-14 18:32:42"
+}

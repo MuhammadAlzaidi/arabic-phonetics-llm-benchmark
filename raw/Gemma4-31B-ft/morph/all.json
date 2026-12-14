@@ -1,0 +1,19 @@
+{
+ "content": "```json\n[\n  {\n    \"word\": \"كَاتِب\",\n    \"ipa\": \"/kaː.tib/\",\n    \"syllables\": \"CVV.CVC\",\n    \"root\": \"كتب\",\n    \"pattern\": \"فَاعِل\"\n  },\n  {\n    \"word\": \"مَكْتُوب\",\n    \"ipa\": \"/mak.tuːb/\",\n    \"syllables\": \"CVC.CVVC\",\n    \"root\": \"كتب\",\n    \"pattern\": \"مَفْعُول\"\n  },\n  {\n    \"word\": \"اِسْتِخْرَاج\",\n    \"ipa\": \"/is.tix.raːdʒ/\",\n    \"syllables\": \"VC.CVC.CVVC\",\n    \"root\": \"خرج\",\n    \"pattern\": \"اِسْتِفْعَال\"\n  },\n  {\n    \"word\": \"كَتَبَ\",\n    \"ipa\": \"/ka.tab/\",\n    \"syllables\": \"CV.CVC\",\n    \"root\": \"كتب\",\n    \"pattern\": \"فَعَلَ\"\n  },\n  {\n    \"word\": \"مَفَاتِيح\",\n    \"ipa\": \"/ma.fa.tiːx/\",\n    \"syllables\": \"CV.CV.CVVC\",\n    \"root\": \"فتح\",\n    \"pattern\": \"مَفَاعِيْل\"\n  },\n  {\n    \"word\": \"دَرْس\",\n    \"ipa\": \"/dars/\",\n    \"syllables\": \"CVCC\",\n    \"root\": \"درس\",\n    \"pattern\": \"فَعْل\"\n  },\n  {\n    \"word\": \"قَالَ\",\n    \"ipa\": \"/qaːl/\",\n    \"syllables\": \"CVVC\",\n    \"root\": \"قول\",\n    \"pattern\": \"فَعَلَ\"\n  },\n  {\n    \"word\": \"عَلَّمَ\",\n    \"ipa\": \"/ʿal.lam/\",\n    \"syllables\": \"CV.CVC\",\n    \"root\": \"علم\",\n    \"pattern\": \"فَعَّلَ\"\n  },\n  {\n    \"word\": \"مُسْتَشْفَى\",\n    \"ipa\": \"/mus.tash.faː/\",\n    \"syllables\": \"CVC.CVC.CVV\",\n    \"root\": \"شفي\",\n    \"pattern\": \"مُسْتَفْعَل\"\n  },\n  {\n    \"word\": \"أَقْلَام\",\n    \"ipa\": \"/aq.laːm/\",\n    \"syllables\": \"VC.CVVC\",\n    \"root\": \"قلم\",\n    \"pattern\": \"أَفْعَال\"\n  }\n]\n```",
+ "thinking_chars": 4860,
+ "eval_count": 2680,
+ "eval_s": 43.283974,
+ "wall_s": 43.66,
+ "done_reason": "stop",
+ "model": "Gemma4-31B-ft",
+ "ollama_tag": "gemma4-31b:sft",
+ "task": "morph",
+ "id": "all",
+ "prompt": "For each Arabic word below give: its pausal pronunciation in broad IPA with syllable boundaries, its syllable structure as a CV template (use C, V, VV for long vowels, '.' between syllables; geminates count as two C), its consonantal root (letters only) and its morphological pattern (wazn) written with ف ع ل.\nWords: كَاتِب، مَكْتُوب، اِسْتِخْرَاج، كَتَبَ، مَفَاتِيح، دَرْس، قَالَ، عَلَّمَ، مُسْتَشْفَى، أَقْلَام\n\nReturn ONLY a JSON array in a ```json block, one object per word, keys: \"word\", \"ipa\", \"syllables\", \"root\", \"pattern\".",
+ "options": {
+  "num_ctx": 20480,
+  "num_predict": 16384,
+  "seed": 42
+ },
+ "time": "2026-12-14 18:56:05"
+}

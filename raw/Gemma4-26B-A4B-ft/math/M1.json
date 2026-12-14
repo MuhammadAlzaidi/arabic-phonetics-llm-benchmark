@@ -1,0 +1,19 @@
+{
+ "content": "To calculate the mean fundamental frequency ($F0$), divide the number of glottal cycles by the total duration in seconds:\n\n$T = 120\\text{ ms} = 0.12\\text{ s}$\n$N = 18$\n$F0 = \\frac{N}{T} = \\frac{18}{0.12} = 150\\text{ Hz}$\n\nANSWER: 150",
+ "thinking_chars": 936,
+ "eval_count": 517,
+ "eval_s": 2.369883,
+ "wall_s": 2.48,
+ "done_reason": "stop",
+ "model": "Gemma4-26B-A4B-ft",
+ "ollama_tag": "gemma4-26b-a4b:sft",
+ "task": "math",
+ "id": "M1",
+ "prompt": "A vowel lasts 120 ms and contains 18 complete glottal cycles. What is its mean F0 in Hz?\n\nShow your working briefly. On the last line write only: ANSWER: <number>",
+ "options": {
+  "num_ctx": 20480,
+  "num_predict": 16384,
+  "seed": 42
+ },
+ "time": "2026-12-14 18:40:25"
+}

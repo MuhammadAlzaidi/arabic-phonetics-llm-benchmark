@@ -1,0 +1,19 @@
+{
+ "content": "",
+ "thinking_chars": 44500,
+ "eval_count": 16384,
+ "eval_s": 79.614001,
+ "wall_s": 79.9,
+ "done_reason": "length",
+ "model": "Gemma4-26B-A4B-ft",
+ "ollama_tag": "gemma4-26b-a4b:sft",
+ "task": "proofread",
+ "id": "all",
+ "prompt": "Proofread the following Arabic academic text. Correct spelling, hamza, ta marbuta and grammar errors only; do not rephrase, reorder or add words.\n\nاجرى الباحثون دراسة صوتيه على لهجة نجد، وقد توصلو الى ان المقاطع الطويله تحمل النبر في الغالب. وكانت العينة مكونه من عشرين متحدثين، سجلت أصواتهم في غرفة هادءة. ثم حلل الباحثون التسجيلات باستخدام برنامج برات، واستخرجو مدة كل مقطع واعلى قيمة للتردد الأساسي. وأظهرت النتائج أن المتحدثين لم يختلفون كثيرا في أنماط النبر، الا أن الإيقاع كان أسرع عند الشباب.\n\nReturn the corrected text between <corrected> and </corrected>, then list each correction.",
+ "options": {
+  "num_ctx": 20480,
+  "num_predict": 16384,
+  "seed": 42
+ },
+ "time": "2026-12-14 18:44:20"
+}

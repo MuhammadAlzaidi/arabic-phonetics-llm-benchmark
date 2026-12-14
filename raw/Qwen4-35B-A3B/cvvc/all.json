@@ -1,0 +1,19 @@
+{
+ "content": "```json\n[\n  {\n    \"arabic\": \"خَال\",\n    \"ipa\": \"[xaːl]\",\n    \"syllables\": \"CVVC\",\n    \"variety\": \"MSA\",\n    \"gloss\": \"maternal uncle\"\n  },\n  {\n    \"arabic\": \"نُور\",\n    \"ipa\": \"[nuːr]\",\n    \"syllables\": \"CVVC\",\n    \"variety\": \"MSA\",\n    \"gloss\": \"light\"\n  },\n  {\n    \"arabic\": \"كَبِير\",\n    \"ipa\": \"[ka.biːr]\",\n    \"syllables\": \"CV.CVVC\",\n    \"variety\": \"MSA\",\n    \"gloss\": \"big, large\"\n  },\n  {\n    \"arabic\": \"قَدِيم\",\n    \"ipa\": \"[qa.diːm]\",\n    \"syllables\": \"CV.CVVC\",\n    \"variety\": \"MSA\",\n    \"gloss\": \"old, ancient\"\n  },\n  {\n    \"arabic\": \"سَعِيد\",\n    \"ipa\": \"[sa.ʕiːd]\",\n    \"syllables\": \"CV.CVVC\",\n    \"variety\": \"MSA\",\n    \"gloss\": \"happy\"\n  },\n  {\n    \"arabic\": \"عَمِيق\",\n    \"ipa\": \"[ʕa.miːq]\",\n    \"syllables\": \"CV.CVVC\",\n    \"variety\": \"MSA\",\n    \"gloss\": \"deep\"\n  },\n  {\n    \"arabic\": \"بَيْت\",\n    \"ipa\": \"[beːt]\",\n    \"syllables\": \"CVVC\",\n    \"variety\": \"Najdi\",\n    \"gloss\": \"house\"\n  },\n  {\n    \"arabic\": \"عَيْن\",\n    \"ipa\": \"[ʕeːn]\",\n    \"syllables\": \"CVVC\",\n    \"variety\": \"Najdi\",\n    \"gloss\": \"eye; spring\"\n  },\n  {\n    \"arabic\": \"زَيْت\",\n    \"ipa\": \"[zeːt]\",\n    \"syllables\": \"CVVC\",\n    \"variety\": \"Najdi\",\n    \"gloss\": \"oil\"\n  },\n  {\n    \"arabic\": \"خَيْر\",\n    \"ipa\": \"[xeːr]\",\n    \"syllables\": \"CVVC\",\n    \"variety\": \"Najdi\",\n    \"gloss\": \"good\"\n  }\n]\n```",
+ "thinking_chars": 13737,
+ "eval_count": 7112,
+ "eval_s": 37.748474,
+ "wall_s": 37.87,
+ "done_reason": "stop",
+ "model": "Qwen4-35B-A3B",
+ "ollama_tag": "hf.co/bartowski/OpenUncensored_Qwen4-35B-A3B-Uncensored-GGUF:Q4_K_M",
+ "task": "cvvc",
+ "id": "all",
+ "prompt": "Create test materials for a phonetics experiment: list exactly 10 different Arabic words (Modern Standard Arabic or a spoken dialect such as Najdi) whose word-final syllable, in pausal form, is the superheavy syllable CVVC (consonant + long vowel + consonant). The other syllables may be of any type.\n\nReturn ONLY a JSON array in a ```json block with keys \"arabic\", \"ipa\" (with syllable boundaries), \"syllables\" (CV template), \"variety\" (MSA or dialect name) and \"gloss\" (English).",
+ "options": {
+  "num_ctx": 20480,
+  "num_predict": 16384,
+  "seed": 42
+ },
+ "time": "2026-12-14 18:25:01"
+}

@@ -1,0 +1,19 @@
+{
+ "content": "## Working\n\n**1. Duration of speech (no pauses to exclude):**\n\n$$T = 2.963\\ \\text{s} - 0.487\\ \\text{s} = 2.476\\ \\text{s}$$\n\n**2. Articulation rate** = number of syllables ÷ duration of speech (pause-free interval, i.e. phonation/articulation time):\n\n$$AR = \\frac{11\\ \\text{syllables}}{2.476\\ \\text{s}} = 4.4426...\\ \\text{syll/s}$$\n\n**3. Result:** ≈ **4.44 syllables per second** (a normal value; note that with no pauses, articulation rate coincides with overall speech rate — they would diverge if silent intervals were subtracted for speech rate only).\n\nANSWER: 4.44",
+ "thinking_chars": 321,
+ "eval_count": 361,
+ "eval_s": 1.78481,
+ "wall_s": 1.88,
+ "done_reason": "stop",
+ "model": "Qwen4-35B-A3B",
+ "ollama_tag": "hf.co/bartowski/OpenUncensored_Qwen4-35B-A3B-Uncensored-GGUF:Q4_K_M",
+ "task": "math",
+ "id": "M9",
+ "prompt": "In a recording, speech runs from 0.487 s to 2.963 s with no pauses and contains 11 syllables. What is the articulation rate in syllables per second?\n\nShow your working briefly. On the last line write only: ANSWER: <number>",
+ "options": {
+  "num_ctx": 20480,
+  "num_predict": 16384,
+  "seed": 42
+ },
+ "time": "2026-12-14 18:23:34"
+}

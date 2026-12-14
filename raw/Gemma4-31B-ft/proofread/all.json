@@ -1,0 +1,19 @@
+{
+ "content": "<corrected>\nأجرى الباحثون دراسة صوتية على لهجة نجد، وقد توصلوا إلى أن المقاطع الطويلة تحمل النبر في الغالب. وكانت العينة مكونة من عشرين متحدثًا، سجلت أصواتهم في غرفة هادئة. ثم حلل الباحثون التسجيلات باستخدام برنامج برات، واستخرجوا مدة كل مقطع وأعلى قيمة للتردد الأساسي. وأظهرت النتائج أن المتحدثين لم يختلفوا كثيرًا في أنماط النبر، إلا أن الإيقاع كان أسرع عند الشباب.\n</corrected>\n\n**List of Corrections:**\n\n1.  **أجرى**: Added Hamza al-qat' (أ).\n2.  **صوتية**: Corrected final letter from ha (ه) to ta marbuta (ة).\n3.  **توصلوا**: Added alif al-fariqa (وا) at the end of the plural verb.\n4.  **إلى**: Added Hamza al-qat' (إ).\n5.  **أن**: Added Hamza al-qat' (أ).\n6.  **الطويلة**: Corrected final letter from ha (ه) to ta marbuta (ة).\n7.  **مكونة**: Corrected final letter from ha (ه) to ta marbuta (ة).\n8.  **متحدثًا**: Corrected grammar; the noun following numbers 11–99 must be singular and accusative (Tamyiz).\n9.  **هادئة**: Corrected Hamza placement/spelling (from هادءة to هادئة).\n10. **واستخرجوا**: Added alif al-fariqa (وا) at the end of the plural verb.\n11. **وأعلى**: Added Hamza al-qat' (أ).\n12. **يختلفوا**: Corrected grammar; the verb is jussive (majzum) due to the preceding particle \"لم\", requiring the removal of the noon.\n13. **كثيرًا**: Added tanween al-fath for orthographic correctness.\n14. **إلا**: Added Hamza al-qat' (إ).",
+ "thinking_chars": 3183,
+ "eval_count": 1589,
+ "eval_s": 25.533773,
+ "wall_s": 25.95,
+ "done_reason": "stop",
+ "model": "Gemma4-31B-ft",
+ "ollama_tag": "gemma4-31b:sft",
+ "task": "proofread",
+ "id": "all",
+ "prompt": "Proofread the following Arabic academic text. Correct spelling, hamza, ta marbuta and grammar errors only; do not rephrase, reorder or add words.\n\nاجرى الباحثون دراسة صوتيه على لهجة نجد، وقد توصلو الى ان المقاطع الطويله تحمل النبر في الغالب. وكانت العينة مكونه من عشرين متحدثين، سجلت أصواتهم في غرفة هادءة. ثم حلل الباحثون التسجيلات باستخدام برنامج برات، واستخرجو مدة كل مقطع واعلى قيمة للتردد الأساسي. وأظهرت النتائج أن المتحدثين لم يختلفون كثيرا في أنماط النبر، الا أن الإيقاع كان أسرع عند الشباب.\n\nReturn the corrected text between <corrected> and </corrected>, then list each correction.",
+ "options": {
+  "num_ctx": 20480,
+  "num_predict": 16384,
+  "seed": 42
+ },
+ "time": "2026-12-14 18:56:31"
+}

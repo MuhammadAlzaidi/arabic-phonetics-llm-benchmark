@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+audio/
+*.wav
+*.label
+code/tmp*/
+scores/_check.praat

@@ -1,0 +1,19 @@
+{
+ "content": "```json\n[\n  {\"id\": \"S1\", \"ipa\": \"/ðahaba ʔatˤːalibu ʔilaː ʔalmadrasati/\"},\n  {\"id\": \"S2\", \"ipa\": \"/qaraʔat maliːkatu kitaːban dʒadiːdan/\"},\n  {\"id\": \"S3\", \"ipa\": \"/hamat majmuːnatu nawaːla mina ʔalbardi/\"},\n  {\"id\": \"S4\", \"ipa\": \"/yadrusu ʔatˤullaːbu ʔallugata ʔalʕarabiyyata/\"},\n  {\"id\": \"S5\", \"ipa\": \"/hal samiʕta sˤawta ʔalmuʕallimi/\"}\n]\n```",
+ "thinking_chars": 6325,
+ "eval_count": 3012,
+ "eval_s": 49.356304,
+ "wall_s": 49.84,
+ "done_reason": "stop",
+ "model": "Gemma4-31B-ft",
+ "ollama_tag": "gemma4-31b:sft",
+ "task": "ipa",
+ "id": "all",
+ "prompt": "Transcribe each fully vowelled Modern Standard Arabic sentence into broad phonemic IPA. Transcribe each word in isolation (citation form) exactly as vowelled, keep case endings, write the glottal stop of initial hamza (including hamzat al-wasl in isolation) as ʔ, mark long vowels with ː and pharyngealised consonants with ˤ.\n\nS1: ذَهَبَ الطَّالِبُ إِلَى المَدْرَسَةِ\nS2: قَرَأَتْ مَلِيكَةُ كِتَابًا جَدِيدًا\nS3: حَمَتْ مَيْمُونَةُ نَوَالَ مِنَ البَرْدِ\nS4: يَدْرُسُ الطُّلَّابُ اللُّغَةَ العَرَبِيَّةَ\nS5: هَلْ سَمِعْتَ صَوْتَ المُعَلِّمِ\n\nReturn ONLY a JSON array in a ```json block: [{\"id\": \"S1\", \"ipa\": \"...\"}, ...]",
+ "options": {
+  "num_ctx": 20480,
+  "num_predict": 16384,
+  "seed": 42
+ },
+ "time": "2026-12-14 18:57:21"
+}

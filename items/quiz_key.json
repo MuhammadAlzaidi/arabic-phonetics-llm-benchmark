@@ -1,0 +1,182 @@
+[
+ {
+  "id": "Q2",
+  "n_options": 4,
+  "key": "C",
+  "debated": false
+ },
+ {
+  "id": "Q3",
+  "n_options": 4,
+  "key": "A",
+  "debated": false
+ },
+ {
+  "id": "Q4",
+  "n_options": 4,
+  "key": "A",
+  "debated": false
+ },
+ {
+  "id": "Q5",
+  "n_options": 2,
+  "key": "A",
+  "debated": false
+ },
+ {
+  "id": "Q6",
+  "n_options": 4,
+  "key": "A",
+  "debated": false
+ },
+ {
+  "id": "Q7",
+  "n_options": 2,
+  "key": "A",
+  "debated": true
+ },
+ {
+  "id": "Q8",
+  "n_options": 2,
+  "key": "A",
+  "debated": true
+ },
+ {
+  "id": "Q9",
+  "n_options": 4,
+  "key": "C",
+  "debated": false
+ },
+ {
+  "id": "Q10",
+  "n_options": 2,
+  "key": "B",
+  "debated": false
+ },
+ {
+  "id": "Q11",
+  "n_options": 4,
+  "key": "C",
+  "debated": false
+ },
+ {
+  "id": "Q12",
+  "n_options": 4,
+  "key": "A",
+  "debated": false
+ },
+ {
+  "id": "Q13",
+  "n_options": 2,
+  "key": "A",
+  "debated": false
+ },
+ {
+  "id": "Q14",
+  "n_options": 4,
+  "key": "A",
+  "debated": false
+ },
+ {
+  "id": "Q15",
+  "n_options": 2,
+  "key": "B",
+  "debated": false
+ },
+ {
+  "id": "Q16",
+  "n_options": 2,
+  "key": "A",
+  "debated": false
+ },
+ {
+  "id": "Q17",
+  "n_options": 4,
+  "key": "C",
+  "debated": false
+ },
+ {
+  "id": "Q18",
+  "n_options": 2,
+  "key": "A",
+  "debated": false
+ },
+ {
+  "id": "Q19",
+  "n_options": 2,
+  "key": "B",
+  "debated": false
+ },
+ {
+  "id": "Q20",
+  "n_options": 4,
+  "key": "C",
+  "debated": false
+ },
+ {
+  "id": "Q21",
+  "n_options": 4,
+  "key": "A",
+  "debated": false
+ },
+ {
+  "id": "Q22",
+  "n_options": 4,
+  "key": "A",
+  "debated": false
+ },
+ {
+  "id": "Q23",
+  "n_options": 2,
+  "key": "A",
+  "debated": false
+ },
+ {
+  "id": "Q24",
+  "n_options": 2,
+  "key": "A",
+  "debated": false
+ },
+ {
+  "id": "Q25",
+  "n_options": 4,
+  "key": "C",
+  "debated": false
+ },
+ {
+  "id": "Q26",
+  "n_options": 2,
+  "key": "B",
+  "debated": true
+ },
+ {
+  "id": "Q27",
+  "n_options": 4,
+  "key": "A",
+  "debated": false
+ },
+ {
+  "id": "Q28",
+  "n_options": 4,
+  "key": "A",
+  "debated": false
+ },
+ {
+  "id": "Q29",
+  "n_options": 2,
+  "key": "B",
+  "debated": false
+ },
+ {
+  "id": "Q30",
+  "n_options": 4,
+  "key": "C",
+  "debated": false
+ },
+ {
+  "id": "Q31",
+  "n_options": 2,
+  "key": "A",
+  "debated": false
+ }
+]

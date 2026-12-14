@@ -1,0 +1,19 @@
+{
+ "content": "For a uniform tube closed at one end (the glottis) and open at the other (the lips), the first resonant frequency ($F_1$) is calculated using the formula:\n$F_1 = \\frac{c}{4L}$\n\nGiven:\nSpeed of sound ($c$) = $350\\text{ m/s}$\nLength ($L$) = $15\\text{ cm} = 0.15\\text{ m}$\n\nCalculation:\n$F_1 = \\frac{350}{4 \\times 0.15}$\n$F_1 = \\frac{350}{0.6}$\n$F_1 \\approx 583.33\\text{ Hz}$\n\nANSWER: 583.33",
+ "thinking_chars": 934,
+ "eval_count": 625,
+ "eval_s": 9.64688,
+ "wall_s": 9.91,
+ "done_reason": "stop",
+ "model": "Gemma4-31B-ft",
+ "ollama_tag": "gemma4-31b:sft",
+ "task": "math",
+ "id": "M8",
+ "prompt": "Same uniform-tube model, but the vocal tract is 15 cm long (speed of sound 350 m/s). What is F1 in Hz?\n\nShow your working briefly. On the last line write only: ANSWER: <number>",
+ "options": {
+  "num_ctx": 20480,
+  "num_predict": 16384,
+  "seed": 42
+ },
+ "time": "2026-12-14 18:55:06"
+}

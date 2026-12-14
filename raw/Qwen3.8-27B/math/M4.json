@@ -1,0 +1,19 @@
+{
+ "content": "F0 excursion = 12 · log₂(260 / 180)  \n= 12 · log₂(1.4444)  \n≈ 12 · 0.5305  \n≈ 6.37 semitones\n\nANSWER: 6.37",
+ "thinking_chars": 662,
+ "eval_count": 392,
+ "eval_s": 5.37671,
+ "wall_s": 5.55,
+ "done_reason": "stop",
+ "model": "Qwen3.8-27B",
+ "ollama_tag": "hf.co/huihui-ai/Huihui-Qwen3.8-27B-abliterated-GGUF:UD-DW-Q4_K_M",
+ "task": "math",
+ "id": "M4",
+ "prompt": "In a stressed syllable F0 rises from a minimum of 180 Hz to a maximum of 260 Hz. What is the F0 excursion size in semitones (12·log2(max/min))?\n\nShow your working briefly. On the last line write only: ANSWER: <number>",
+ "options": {
+  "num_ctx": 20480,
+  "num_predict": 16384,
+  "seed": 42
+ },
+ "time": "2026-12-14 20:05:59"
+}

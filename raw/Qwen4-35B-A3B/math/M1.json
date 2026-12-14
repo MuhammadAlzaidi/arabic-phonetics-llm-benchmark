@@ -1,0 +1,19 @@
+{
+ "content": "## Working\n\nMean F0 is simply the reciprocal of the mean glottal cycle period, i.e. the total number of complete cycles divided by the total time spanned:\n\n- Number of cycles: **N = 18**\n- Duration: **T = 120 ms = 0.120 s**\n\nMean period:\n$$T_0 = \\frac{T}{N} = \\frac{120\\ \\text{ms}}{18} = 6.67\\ \\text{ms}$$\n\nMean F0:\n$$F_0 = \\frac{N}{T} = \\frac{18}{0.120\\ \\text{s}} = \\frac{1}{0.00667\\ \\text{s}} = 150\\ \\text{Hz}$$\n\n(Sanity check: 150 Hz falls in the typical modal range for a sustained vowel, so 18 cycles in 120 ms is plausible.)\n\nANSWER: 150",
+ "thinking_chars": 130,
+ "eval_count": 279,
+ "eval_s": 1.475353,
+ "wall_s": 1.57,
+ "done_reason": "stop",
+ "model": "Qwen4-35B-A3B",
+ "ollama_tag": "hf.co/bartowski/OpenUncensored_Qwen4-35B-A3B-Uncensored-GGUF:Q4_K_M",
+ "task": "math",
+ "id": "M1",
+ "prompt": "A vowel lasts 120 ms and contains 18 complete glottal cycles. What is its mean F0 in Hz?\n\nShow your working briefly. On the last line write only: ANSWER: <number>",
+ "options": {
+  "num_ctx": 20480,
+  "num_predict": 16384,
+  "seed": 42
+ },
+ "time": "2026-12-14 18:23:18"
+}

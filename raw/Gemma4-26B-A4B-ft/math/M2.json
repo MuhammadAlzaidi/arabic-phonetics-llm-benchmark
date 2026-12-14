@@ -1,0 +1,19 @@
+{
+ "content": "The glottal period ($T$) is the reciprocal of the fundamental frequency ($F_0$):\n\n$T = 1 / F_0$\n$T = 1 / 220 \\text{ Hz}$\n$T \\approx 0.00454545 \\text{ s}$\n$T \\text{ (ms)} = 0.00454545 \\times 1000 = 4.54545... \\text{ ms}$\n\nRounding to two decimal places:\nANSWER: 4.55",
+ "thinking_chars": 3200,
+ "eval_count": 1504,
+ "eval_s": 6.63604,
+ "wall_s": 6.74,
+ "done_reason": "stop",
+ "model": "Gemma4-26B-A4B-ft",
+ "ollama_tag": "gemma4-26b-a4b:sft",
+ "task": "math",
+ "id": "M2",
+ "prompt": "A speaker's F0 is 220 Hz. What is the glottal period in milliseconds?\n\nShow your working briefly. On the last line write only: ANSWER: <number>",
+ "options": {
+  "num_ctx": 20480,
+  "num_predict": 16384,
+  "seed": 42
+ },
+ "time": "2026-12-14 18:40:32"
+}

@@ -1,0 +1,19 @@
+{
+ "content": "```json\n[\n  {\n    \"arabic\": \"كتاب\",\n    \"ipa\": \"/ki.tāb/\",\n    \"syllables\": \"CV.CVVC\",\n    \"variety\": \"MSA\",\n    \"gloss\": \"book\"\n  },\n  {\n    \"arabic\": \"باب\",\n    \"ipa\": \"/bāb/\",\n    \"syllables\": \"CVVC\",\n    \"variety\": \"MSA\",\n    \"gloss\": \"door\"\n  },\n  {\n    \"arabic\": \"امتحان\",\n    \"ipa\": \"/im.ti.ḥān/\",\n    \"syllables\": \"VC.CV.CVVC\",\n    \"variety\": \"MSA\",\n    \"gloss\": \"exam\"\n  },\n  {\n    \"arabic\": \"ميزان\",\n    \"ipa\": \"/mī.zān/\",\n    \"syllables\": \"CVVC.CVVC\",\n    \"variety\": \"MSA\",\n    \"gloss\": \"scale\"\n  },\n  {\n    \"arabic\": \"بيان\",\n    \"ipa\": \"/ba.yān/\",\n    \"syllables\": \"CV.CVVC\",\n    \"variety\": \"MSA\",\n    \"gloss\": \"statement\"\n  },\n  {\n    \"arabic\": \"قانون\",\n    \"ipa\": \"/qā.nūn/\",\n    \"syllables\": \"CVVC.CVVC\",\n    \"variety\": \"MSA\",\n    \"gloss\": \"law\"\n  },\n  {\n    \"arabic\": \"سكون\",\n    \"ipa\": \"/su.kūn/\",\n    \"syllables\": \"CV.CVVC\",\n    \"variety\": \"MSA\",\n    \"gloss\": \"silence\"\n  },\n  {\n    \"arabic\": \"حليب\",\n    \"ipa\": \"/ḥa.līb/\",\n    \"syllables\": \"CV.CVVC\",\n    \"variety\": \"MSA\",\n    \"gloss\": \"milk\"\n  },\n  {\n    \"arabic\": \"طيار\",\n    \"ipa\": \"/tˤaj.yār/\",\n    \"syllables\": \"CVVC.CVVC\",\n    \"variety\": \"MSA\",\n    \"gloss\": \"pilot\"\n  },\n  {\n    \"arabic\": \"خياط\",\n    \"ipa\": \"/xaj.yāṭ/\",\n    \"syllables\": \"CVVC.CVVC\",\n    \"variety\": \"MSA\",\n    \"gloss\": \"tailor\"\n  }\n]\n```",
+ "thinking_chars": 4445,
+ "eval_count": 2547,
+ "eval_s": 41.240473,
+ "wall_s": 41.64,
+ "done_reason": "stop",
+ "model": "Gemma4-31B-ft",
+ "ollama_tag": "gemma4-31b:sft",
+ "task": "cvvc",
+ "id": "all",
+ "prompt": "Create test materials for a phonetics experiment: list exactly 10 different Arabic words (Modern Standard Arabic or a spoken dialect such as Najdi) whose word-final syllable, in pausal form, is the superheavy syllable CVVC (consonant + long vowel + consonant). The other syllables may be of any type.\n\nReturn ONLY a JSON array in a ```json block with keys \"arabic\", \"ipa\" (with syllable boundaries), \"syllables\" (CV template), \"variety\" (MSA or dialect name) and \"gloss\" (English).",
+ "options": {
+  "num_ctx": 20480,
+  "num_predict": 16384,
+  "seed": 42
+ },
+ "time": "2026-12-14 18:58:02"
+}

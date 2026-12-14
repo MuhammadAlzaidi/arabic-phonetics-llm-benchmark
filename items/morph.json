@@ -1,0 +1,62 @@
+[
+ {
+  "word": "كَاتِب",
+  "syll": "CVV.CVC",
+  "root": "كتب",
+  "pattern": "فاعل"
+ },
+ {
+  "word": "مَكْتُوب",
+  "syll": "CVC.CVVC",
+  "root": "كتب",
+  "pattern": "مفعول"
+ },
+ {
+  "word": "اِسْتِخْرَاج",
+  "syll": "CVC.CVC.CVVC",
+  "root": "خرج",
+  "pattern": "استفعال"
+ },
+ {
+  "word": "كَتَبَ",
+  "syll": "CV.CVC",
+  "root": "كتب",
+  "pattern": "فعل"
+ },
+ {
+  "word": "مَفَاتِيح",
+  "syll": "CV.CVV.CVVC",
+  "root": "فتح",
+  "pattern": "مفاعيل"
+ },
+ {
+  "word": "دَرْس",
+  "syll": "CVCC",
+  "root": "درس",
+  "pattern": "فعل"
+ },
+ {
+  "word": "قَالَ",
+  "syll": "CVVC",
+  "root": "قول",
+  "pattern": "فعل"
+ },
+ {
+  "word": "عَلَّمَ",
+  "syll": "CVC.CVC",
+  "root": "علم",
+  "pattern": "فعّل"
+ },
+ {
+  "word": "مُسْتَشْفَى",
+  "syll": "CVC.CVC.CVV",
+  "root": "شفي",
+  "pattern": "مستفعل"
+ },
+ {
+  "word": "أَقْلَام",
+  "syll": "CVC.CVVC",
+  "root": "قلم",
+  "pattern": "أفعال"
+ }
+]

@@ -1,0 +1,52 @@
+[
+ {
+  "id": "M1",
+  "q": "A vowel lasts 120 ms and contains 18 complete glottal cycles. What is its mean F0 in Hz?",
+  "answer": 150
+ },
+ {
+  "id": "M2",
+  "q": "A speaker's F0 is 220 Hz. What is the glottal period in milliseconds?",
+  "answer": 4.545454545454546
+ },
+ {
+  "id": "M3",
+  "q": "In a 500 ms voiced stretch, the first 250 ms contains 30 glottal cycles and the next 250 ms contains 40 cycles. What is the mean F0 (Hz) over the whole 500 ms?",
+  "answer": 140
+ },
+ {
+  "id": "M4",
+  "q": "In a stressed syllable F0 rises from a minimum of 180 Hz to a maximum of 260 Hz. What is the F0 excursion size in semitones (12\u00b7log2(max/min))?",
+  "answer": 6.366176600385358
+ },
+ {
+  "id": "M5",
+  "q": "On a waveform, one glottal period lasts 8 ms, and within it you count 4 complete cycles of the damped first-formant ringing. Estimate F1 in Hz.",
+  "answer": 500
+ },
+ {
+  "id": "M6",
+  "q": "Within one glottal period of 5 ms you count 7.5 cycles of the second-formant ringing. Estimate F2 in Hz.",
+  "answer": 1500
+ },
+ {
+  "id": "M7",
+  "q": "Model the vocal tract as a uniform tube closed at the glottis and open at the lips, length 17.5 cm, speed of sound 350 m/s. What is F2 in Hz?",
+  "answer": 1500
+ },
+ {
+  "id": "M8",
+  "q": "Same uniform-tube model, but the vocal tract is 15 cm long (speed of sound 350 m/s). What is F1 in Hz?",
+  "answer": 583.3333333333334
+ },
+ {
+  "id": "M9",
+  "q": "In a recording, speech runs from 0.487 s to 2.963 s with no pauses and contains 11 syllables. What is the articulation rate in syllables per second?",
+  "answer": 4.44264943457189
+ },
+ {
+  "id": "M10",
+  "q": "A long vowel lasts 180 ms and contains 27 glottal cycles; a short vowel lasts 80 ms and contains 13 cycles. What is F0 of the short vowel minus F0 of the long vowel, in Hz?",
+  "answer": 12.5
+ }
+]

@@ -1,0 +1,19 @@
+{
+ "content": "```json\n[\n  {\"arabic\": \"كِتَاب\", \"ipa\": \"ki.taːb\", \"syllables\": \"CV.CVVC\", \"variety\": \"MSA\", \"gloss\": \"book\"},\n  {\"arabic\": \"سَمَاء\", \"ipa\": \"sa.maːʔ\", \"syllables\": \"CV.CVVC\", \"variety\": \"MSA\", \"gloss\": \"sky\"},\n  {\"arabic\": \"جَمِيل\", \"ipa\": \"d͡ʒa.miːl\", \"syllables\": \"CV.CVVC\", \"variety\": \"MSA\", \"gloss\": \"beautiful\"},\n  {\"arabic\": \"بَعِيد\", \"ipa\": \"ba.ʕiːd\", \"syllables\": \"CV.CVVC\", \"variety\": \"MSA\", \"gloss\": \"far\"},\n  {\"arabic\": \"بَلِيغ\", \"ipa\": \"ba.liːɣ\", \"syllables\": \"CV.CVVC\", \"variety\": \"MSA\", \"gloss\": \"eloquent\"},\n  {\"arabic\": \"حَقِيق\", \"ipa\": \"ħa.qiːq\", \"syllables\": \"CV.CVVC\", \"variety\": \"MSA\", \"gloss\": \"true\"},\n  {\"arabic\": \"كَرِيم\", \"ipa\": \"ka.riːm\", \"syllables\": \"CV.CVVC\", \"variety\": \"MSA\", \"gloss\": \"generous\"},\n  {\"arabic\": \"شَرِيف\", \"ipa\": \"ʃa.riːf\", \"syllables\": \"CV.CVVC\", \"variety\": \"MSA\", \"gloss\": \"noble\"},\n  {\"arabic\": \"عَظِيم\", \"ipa\": \"ʕa.ɮiːm\", \"syllables\": \"CV.CVVC\", \"variety\": \"MSA\", \"gloss\": \"great\"},\n  {\"arabic\": \"صَرِيح\", \"ipa\": \"sa.riːħ\", \"syllables\": \"CV.CVVC\", \"variety\": \"MSA\", \"gloss\": \"frank\"}\n]\n```",
+ "thinking_chars": 19154,
+ "eval_count": 8045,
+ "eval_s": 31.017854,
+ "wall_s": 31.18,
+ "done_reason": "stop",
+ "model": "Qwen3.6-35B-A3B-ft",
+ "ollama_tag": "qwen36-35b-a3b:sft",
+ "task": "cvvc",
+ "id": "all",
+ "prompt": "Create test materials for a phonetics experiment: list exactly 10 different Arabic words (Modern Standard Arabic or a spoken dialect such as Najdi) whose word-final syllable, in pausal form, is the superheavy syllable CVVC (consonant + long vowel + consonant). The other syllables may be of any type.\n\nReturn ONLY a JSON array in a ```json block with keys \"arabic\", \"ipa\" (with syllable boundaries), \"syllables\" (CV template), \"variety\" (MSA or dialect name) and \"gloss\" (English).",
+ "options": {
+  "num_ctx": 20480,
+  "num_predict": 16384,
+  "seed": 42
+ },
+ "time": "2026-12-14 18:35:31"
+}

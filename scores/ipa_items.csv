@@ -1,0 +1,26 @@
+model,item,pred,gold,PER
+Qwen4-35B-A3B,S1,ðahaha ʔatˤˤaːlibu ʔilaː ʔalmadrasati,ðahaba ʔatˤtˤaːlibu ʔilaː ʔalmadrasati,0.06451612903225806
+Qwen4-35B-A3B,S2,qaraʔat maliːkatu kitaːban jadiːdan,qaraʔat maliːkatu kitaːban dʒadiːdan,0.034482758620689655
+Qwen4-35B-A3B,S3,hamat majmuːnatu nawaːla mina ʔalbardi,ħamat majmuːnatu nawaːla mina ʔalbardi,0.03125
+Qwen4-35B-A3B,S4,yadrusu ʔatˤˤulːaːbu alluɣata ʔalʕarabijjata,jadrusu ʔatˤtˤullaːbu ʔalluɣata ʔalʕarabijjata,0.05
+Qwen4-35B-A3B,S5,hal samiʕta sˤawta ʔalmuʕallimi,hal samiʕta sˤawta ʔalmuʕallimi,0.0
+Qwen3.6-35B-A3B-ft,S1,,ðahaba ʔatˤtˤaːlibu ʔilaː ʔalmadrasati,1.0
+Qwen3.6-35B-A3B-ft,S2,,qaraʔat maliːkatu kitaːban dʒadiːdan,1.0
+Qwen3.6-35B-A3B-ft,S3,,ħamat majmuːnatu nawaːla mina ʔalbardi,1.0
+Qwen3.6-35B-A3B-ft,S4,,jadrusu ʔatˤtˤullaːbu ʔalluɣata ʔalʕarabijjata,1.0
+Qwen3.6-35B-A3B-ft,S5,,hal samiʕta sˤawta ʔalmuʕallimi,1.0
+Gemma4-26B-A4B-ft,S1,,ðahaba ʔatˤtˤaːlibu ʔilaː ʔalmadrasati,1.0
+Gemma4-26B-A4B-ft,S2,,qaraʔat maliːkatu kitaːban dʒadiːdan,1.0
+Gemma4-26B-A4B-ft,S3,,ħamat majmuːnatu nawaːla mina ʔalbardi,1.0
+Gemma4-26B-A4B-ft,S4,,jadrusu ʔatˤtˤullaːbu ʔalluɣata ʔalʕarabijjata,1.0
+Gemma4-26B-A4B-ft,S5,,hal samiʕta sˤawta ʔalmuʕallimi,1.0
+Gemma4-31B-ft,S1,/ðahaba ʔatˤːalibu ʔilaː ʔalmadrasati/,ðahaba ʔatˤtˤaːlibu ʔilaː ʔalmadrasati,0.03225806451612903
+Gemma4-31B-ft,S2,/qaraʔat maliːkatu kitaːban dʒadiːdan/,qaraʔat maliːkatu kitaːban dʒadiːdan,0.0
+Gemma4-31B-ft,S3,/hamat majmuːnatu nawaːla mina ʔalbardi/,ħamat majmuːnatu nawaːla mina ʔalbardi,0.03125
+Gemma4-31B-ft,S4,/yadrusu ʔatˤullaːbu ʔallugata ʔalʕarabiyyata/,jadrusu ʔatˤtˤullaːbu ʔalluɣata ʔalʕarabijjata,0.05
+Gemma4-31B-ft,S5,/hal samiʕta sˤawta ʔalmuʕallimi/,hal samiʕta sˤawta ʔalmuʕallimi,0.0
+Qwen3.8-27B,S1,,ðahaba ʔatˤtˤaːlibu ʔilaː ʔalmadrasati,1.0
+Qwen3.8-27B,S2,,qaraʔat maliːkatu kitaːban dʒadiːdan,1.0
+Qwen3.8-27B,S3,,ħamat majmuːnatu nawaːla mina ʔalbardi,1.0
+Qwen3.8-27B,S4,,jadrusu ʔatˤtˤullaːbu ʔalluɣata ʔalʕarabijjata,1.0
+Qwen3.8-27B,S5,,hal samiʕta sˤawta ʔalmuʕallimi,1.0

@@ -1,0 +1,31 @@
+model,arabic,ipa,syllables,variety,gloss,self_final_CVVC,duplicate,valid,template_ok,note
+Qwen4-35B-A3B,خال,[xaːl],CVVC,MSA,maternal uncle,True,False,1,1,
+Qwen4-35B-A3B,نور,[nuːr],CVVC,MSA,light,True,False,1,1,
+Qwen4-35B-A3B,كبير,[ka.biːr],CV.CVVC,MSA,"big, large",True,False,1,1,
+Qwen4-35B-A3B,قديم,[qa.diːm],CV.CVVC,MSA,"old, ancient",True,False,1,1,
+Qwen4-35B-A3B,سعيد,[sa.ʕiːd],CV.CVVC,MSA,happy,True,False,1,1,
+Qwen4-35B-A3B,عميق,[ʕa.miːq],CV.CVVC,MSA,deep,True,False,1,1,
+Qwen4-35B-A3B,بيت,[beːt],CVVC,Najdi,house,True,False,1,1,valid in Najdi (monophthongised ay > eː)
+Qwen4-35B-A3B,عين,[ʕeːn],CVVC,Najdi,eye; spring,True,False,1,1,valid in Najdi (monophthongised ay > eː)
+Qwen4-35B-A3B,زيت,[zeːt],CVVC,Najdi,oil,True,False,1,1,valid in Najdi (monophthongised ay > eː)
+Qwen4-35B-A3B,خير,[xeːr],CVVC,Najdi,good,True,False,1,1,valid in Najdi (monophthongised ay > eː)
+Qwen3.6-35B-A3B-ft,كتاب,ki.taːb,CV.CVVC,MSA,book,True,False,1,1,
+Qwen3.6-35B-A3B-ft,سماء,sa.maːʔ,CV.CVVC,MSA,sky,True,False,1,1,
+Qwen3.6-35B-A3B-ft,جميل,d͡ʒa.miːl,CV.CVVC,MSA,beautiful,True,False,1,1,
+Qwen3.6-35B-A3B-ft,بعيد,ba.ʕiːd,CV.CVVC,MSA,far,True,False,1,1,
+Qwen3.6-35B-A3B-ft,بليغ,ba.liːɣ,CV.CVVC,MSA,eloquent,True,False,1,1,
+Qwen3.6-35B-A3B-ft,حقيق,ħa.qiːq,CV.CVVC,MSA,true,True,False,1,1,
+Qwen3.6-35B-A3B-ft,كريم,ka.riːm,CV.CVVC,MSA,generous,True,False,1,1,
+Qwen3.6-35B-A3B-ft,شريف,ʃa.riːf,CV.CVVC,MSA,noble,True,False,1,1,
+Qwen3.6-35B-A3B-ft,عظيم,ʕa.ɮiːm,CV.CVVC,MSA,great,True,False,1,1,IPA error: ɮ for ðˤ
+Qwen3.6-35B-A3B-ft,صريح,sa.riːħ,CV.CVVC,MSA,frank,True,False,1,1,IPA error: s for sˤ
+Gemma4-31B-ft,كتاب,/ki.tāb/,CV.CVVC,MSA,book,True,False,1,1,
+Gemma4-31B-ft,باب,/bāb/,CVVC,MSA,door,True,False,1,1,
+Gemma4-31B-ft,امتحان,/im.ti.ḥān/,VC.CV.CVVC,MSA,exam,True,False,1,0,template should be CVC.CV.CVVC (initial ʔ)
+Gemma4-31B-ft,ميزان,/mī.zān/,CVVC.CVVC,MSA,scale,True,False,1,0,template should be CVV.CVVC
+Gemma4-31B-ft,بيان,/ba.yān/,CV.CVVC,MSA,statement,True,False,1,1,
+Gemma4-31B-ft,قانون,/qā.nūn/,CVVC.CVVC,MSA,law,True,False,1,0,template should be CVV.CVVC
+Gemma4-31B-ft,سكون,/su.kūn/,CV.CVVC,MSA,silence,True,False,1,1,
+Gemma4-31B-ft,حليب,/ḥa.līb/,CV.CVVC,MSA,milk,True,False,1,1,
+Gemma4-31B-ft,طيار,/tˤaj.yār/,CVVC.CVVC,MSA,pilot,True,False,1,0,template should be CVC.CVVC (geminate jj)
+Gemma4-31B-ft,خياط,/xaj.yāṭ/,CVVC.CVVC,MSA,tailor,True,False,1,0,template should be CVC.CVVC (geminate jj)

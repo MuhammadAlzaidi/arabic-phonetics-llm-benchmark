@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this benchmark, please cite it as below."
+title: "Arabic Linguistics & Phonetics LLM Benchmark (pilot)"
+type: dataset
+authors:
+  - family-names: "Alzaidi"
+    given-names: "Muhammad"
+date-released: 2026-12-14
+version: "1.0"
+license: CC-BY-4.0
+repository-code: "https://github.com/MuhammadAlzaidi/arabic-phonetics-llm-benchmark"
+url: "https://huggingface.co/datasets/malzaidi1/arabic-phonetics-llm-benchmark"
+keywords:
+  - Arabic
+  - phonetics
+  - phonology
+  - morphology
+  - IPA
+  - Praat
+  - LLM evaluation

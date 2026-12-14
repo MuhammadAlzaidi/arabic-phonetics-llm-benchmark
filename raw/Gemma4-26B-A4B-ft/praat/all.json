@@ -1,0 +1,19 @@
+{
+ "content": "",
+ "thinking_chars": 33738,
+ "eval_count": 16384,
+ "eval_s": 77.230197,
+ "wall_s": 77.45,
+ "done_reason": "length",
+ "model": "Gemma4-26B-A4B-ft",
+ "ollama_tag": "gemma4-26b-a4b:sft",
+ "task": "praat",
+ "id": "all",
+ "prompt": "Write a Praat script (Praat 6.4) that:\n1. Reads \"A1R1.wav\" and \"A1R1.TextGrid\" from the same folder as the script. The TextGrid has 5 interval tiers: Stress, Weight, Sposition, Pword, Focus, aligned to the same syllable boundaries.\n2. For every non-empty interval on tier 1 measures: start and end (s), duration (ms), F0 maximum, F0 minimum and F0 mean (Hz), F0 excursion size in semitones = 12*log2(max/min), mean intensity (dB), and F1 and F2 (Hz) at the interval midpoint, plus the labels of the same interval on tiers 1-5.\n3. Uses these analysis settings: To Pitch: 0, 75, 500; To Formant (burg): 0, 5, 5500, 0.025, 50; To Intensity: 100, 0, \"yes\".\n4. Writes a tab-separated file \"measures.tsv\" in the same folder with this header row and column order: stress, weight, sposition, pword, focus, start, end, duration_ms, f0_max, f0_min, f0_mean, excursion_st, intensity_mean, f1_mid, f2_mid\n\nReturn the complete script in one ```praat code block.",
+ "options": {
+  "num_ctx": 20480,
+  "num_predict": 16384,
+  "seed": 42
+ },
+ "time": "2026-12-14 18:47:13"
+}

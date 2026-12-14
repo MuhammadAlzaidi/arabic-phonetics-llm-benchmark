@@ -1,0 +1,19 @@
+{
+ "content": "For a uniform tube closed at one end (glottis) and open at the other (lips), the resonance frequencies (formants) are given by the formula:\n$F_n = \\frac{(2n-1)c}{4L}$\n\nGiven:\n$c = 350 \\text{ m/s}$\n$L = 17.5 \\text{ cm} = 0.175 \\text{ m}$\nFor $F_2$, $n = 2$:\n$F_2 = \\frac{(2(2)-1) \\times 350}{4 \\times 0.175}$\n$F_2 = \\frac{3 \\times 350}{0.7}$\n$F_2 = \\frac{1050}{0.7} = 1500 \\text{ Hz}$\n\nANSWER: 1500",
+ "thinking_chars": 1189,
+ "eval_count": 789,
+ "eval_s": 12.258485,
+ "wall_s": 12.46,
+ "done_reason": "stop",
+ "model": "Gemma4-31B-ft",
+ "ollama_tag": "gemma4-31b:sft",
+ "task": "math",
+ "id": "M7",
+ "prompt": "Model the vocal tract as a uniform tube closed at the glottis and open at the lips, length 17.5 cm, speed of sound 350 m/s. What is F2 in Hz?\n\nShow your working briefly. On the last line write only: ANSWER: <number>",
+ "options": {
+  "num_ctx": 20480,
+  "num_predict": 16384,
+  "seed": 42
+ },
+ "time": "2026-12-14 18:54:56"
+}

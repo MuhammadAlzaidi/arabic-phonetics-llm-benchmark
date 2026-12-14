@@ -1,0 +1,19 @@
+{
+ "content": "To calculate the mean fundamental frequency (F0) in Hertz (Hz), which represents cycles per second:\n\n1. Convert the duration from milliseconds to seconds:  \n   120 ms = 0.120 s\n2. Divide the number of glottal cycles by the duration in seconds:  \n   F0 = 18 cycles / 0.120 s = 150 Hz\n\nANSWER: 150",
+ "thinking_chars": 1527,
+ "eval_count": 610,
+ "eval_s": 2.387296,
+ "wall_s": 2.47,
+ "done_reason": "stop",
+ "model": "Qwen3.6-35B-A3B-ft",
+ "ollama_tag": "qwen36-35b-a3b:sft",
+ "task": "math",
+ "id": "M1",
+ "prompt": "A vowel lasts 120 ms and contains 18 complete glottal cycles. What is its mean F0 in Hz?\n\nShow your working briefly. On the last line write only: ANSWER: <number>",
+ "options": {
+  "num_ctx": 20480,
+  "num_predict": 16384,
+  "seed": 42
+ },
+ "time": "2026-12-14 18:32:17"
+}

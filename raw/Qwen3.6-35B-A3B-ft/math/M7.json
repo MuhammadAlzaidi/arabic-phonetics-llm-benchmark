@@ -1,0 +1,19 @@
+{
+ "content": "For a uniform tube closed at one end (glottis) and open at the other (lips), the resonant frequencies (formants) are odd multiples of the fundamental tube resonance:\n$F_n = \\frac{(2n-1)c}{4L}$, where $n = 1, 2, 3, \\dots$\n\nGiven:\n- $c = 350$ m/s\n- $L = 17.5$ cm = 0.175 m\n\nCalculate the base resonance:\n$\\frac{c}{4L} = \\frac{350}{4 \\times 0.175} = \\frac{350}{0.7} = 500$ Hz.\n\nApply the formula for F2 ($n=2$):\n$F_2 = (2 \\times 2 - 1) \\times 500 = 3 \\times 500 = 1500$ Hz.\n\nANSWER: 1500",
+ "thinking_chars": 4743,
+ "eval_count": 1957,
+ "eval_s": 6.880821,
+ "wall_s": 6.97,
+ "done_reason": "stop",
+ "model": "Qwen3.6-35B-A3B-ft",
+ "ollama_tag": "qwen36-35b-a3b:sft",
+ "task": "math",
+ "id": "M7",
+ "prompt": "Model the vocal tract as a uniform tube closed at the glottis and open at the lips, length 17.5 cm, speed of sound 350 m/s. What is F2 in Hz?\n\nShow your working briefly. On the last line write only: ANSWER: <number>",
+ "options": {
+  "num_ctx": 20480,
+  "num_predict": 16384,
+  "seed": 42
+ },
+ "time": "2026-12-14 18:32:49"
+}

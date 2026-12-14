@@ -1,0 +1,19 @@
+{
+ "content": "T = 1000 / F0 = 1000 / 220 = 4.545 ms ≈ 4.55 ms\n\nANSWER: 4.55",
+ "thinking_chars": 1626,
+ "eval_count": 647,
+ "eval_s": 8.865844,
+ "wall_s": 9.04,
+ "done_reason": "stop",
+ "model": "Qwen3.8-27B",
+ "ollama_tag": "hf.co/huihui-ai/Huihui-Qwen3.8-27B-abliterated-GGUF:UD-DW-Q4_K_M",
+ "task": "math",
+ "id": "M2",
+ "prompt": "A speaker's F0 is 220 Hz. What is the glottal period in milliseconds?\n\nShow your working briefly. On the last line write only: ANSWER: <number>",
+ "options": {
+  "num_ctx": 20480,
+  "num_predict": 16384,
+  "seed": 42
+ },
+ "time": "2026-12-14 20:05:50"
+}

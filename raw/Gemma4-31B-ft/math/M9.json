@@ -1,0 +1,19 @@
+{
+ "content": "Duration = 2.963 s - 0.487 s = 2.476 s\nArticulation Rate = 11 syllables / 2.476 s ≈ 4.44 syllables/s\n\nANSWER: 4.44",
+ "thinking_chars": 694,
+ "eval_count": 362,
+ "eval_s": 5.584527,
+ "wall_s": 5.8,
+ "done_reason": "stop",
+ "model": "Gemma4-31B-ft",
+ "ollama_tag": "gemma4-31b:sft",
+ "task": "math",
+ "id": "M9",
+ "prompt": "In a recording, speech runs from 0.487 s to 2.963 s with no pauses and contains 11 syllables. What is the articulation rate in syllables per second?\n\nShow your working briefly. On the last line write only: ANSWER: <number>",
+ "options": {
+  "num_ctx": 20480,
+  "num_predict": 16384,
+  "seed": 42
+ },
+ "time": "2026-12-14 18:55:12"
+}

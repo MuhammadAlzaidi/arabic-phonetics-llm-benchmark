@@ -1,0 +1,5 @@
+{
+ "returncode": 255,
+ "stderr": "Error: Unknown variable:\n« directory$\nScript line 6 not performed or completed:\n« dir$ = directory$ »\nScript “~/AI-Hub/test1/work/Gemma4-31B-ft/praat/script.praat” not completed.\nPraat: script command <<script.praat>> not completed.\n\n",
+ "stdout": ""
+}

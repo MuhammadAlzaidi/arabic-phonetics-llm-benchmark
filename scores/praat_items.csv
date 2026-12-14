@@ -1,0 +1,6 @@
+model,has_code,runs,header_exact,rows,cell_accuracy,error
+Qwen4-35B-A3B,False,False,False,0,0.0,no code block
+Qwen3.6-35B-A3B-ft,True,False,False,0,0.0,Error: Unknown function «script_directory$» in formula.
+Gemma4-26B-A4B-ft,False,False,False,0,0.0,no code block
+Gemma4-31B-ft,True,False,False,0,0.0,Error: Unknown variable:
+Qwen3.8-27B,False,False,False,0,0.0,no code block

@@ -1,0 +1,19 @@
+{
+ "content": "```json\n[\n  {\"word\": \"كَاتِب\", \"ipa\": \"/kaː.tib/\", \"syllables\": \"CV.CV\", \"root\": \"ك ت ب\", \"pattern\": \"فَاعِل\"},\n  {\"word\": \"مَكْتُوب\", \"ipa\": \"/mak.ṭuːb/\", \"syllables\": \"CVC.CVV\", \"root\": \"ك ت ب\", \"pattern\": \"مَفْعُول\"},\n  {\"word\": \"اِسْتِخْرَاج\", \"ipa\": \"/is.ti.xraːʒ/\", \"syllables\": \"CV.CV.CCV\", \"root\": \"خ ر ج\", \"pattern\": \"اِسْتِفْعَال\"},\n  {\"word\": \"كَتَبَ\", \"ipa\": \"/ka.tab/\", \"syllables\": \"CV.CV\", \"root\": \"ك ت ب\", \"pattern\": \"فَعَلَ\"},\n  {\"word\": \"مَفَاتِيح\", \"ipa\": \"/ma.ṭaː.ḥiː/\", \"syllables\": \"CV.CVV.CV\", \"root\": \"ف ت ح\", \"pattern\": \"مَفَاعِيل\"},\n  {\"word\": \"دَرْس\", \"ipa\": \"/dars/\", \"syllables\": \"CVC\", \"root\": \"د ر س\", \"pattern\": \"فَعْل\"},\n  {\"word\": \"قَالَ\", \"ipa\": \"/qāl/\", \"syllables\": \"CVV\", \"root\": \"ق و ل\", \"pattern\": \"فَاعَلَ\"},\n  {\"word\": \"عَلَّمَ\", \"ipa\": \"/ʕal.lam/\", \"syllables\": \"CVC.CVC\", \"root\": \"ع ل م\", \"pattern\": \"فَعَّلَ\"},\n  {\"word\": \"مُسْتَشْفَى\", \"ipa\": \"/mus.ta.ʃfaː/\", \"syllables\": \"CV.CV.CCV\", \"root\": \"ش ف ى\", \"pattern\": \"مُسْتَفْعَلَ\"},\n  {\"word\": \"أَقْلَام\", \"ipa\": \"/ʔaq.lām/\", \"syllables\": \"CVC.CV\", \"root\": \"ق ل م\", \"pattern\": \"أَفْعَال\"}\n]\n```",
+ "thinking_chars": 14762,
+ "eval_count": 6561,
+ "eval_s": 26.181726,
+ "wall_s": 26.41,
+ "done_reason": "stop",
+ "model": "Qwen3.6-35B-A3B-ft",
+ "ollama_tag": "qwen36-35b-a3b:sft",
+ "task": "morph",
+ "id": "all",
+ "prompt": "For each Arabic word below give: its pausal pronunciation in broad IPA with syllable boundaries, its syllable structure as a CV template (use C, V, VV for long vowels, '.' between syllables; geminates count as two C), its consonantal root (letters only) and its morphological pattern (wazn) written with ف ع ل.\nWords: كَاتِب، مَكْتُوب، اِسْتِخْرَاج، كَتَبَ، مَفَاتِيح، دَرْس، قَالَ، عَلَّمَ، مُسْتَشْفَى، أَقْلَام\n\nReturn ONLY a JSON array in a ```json block, one object per word, keys: \"word\", \"ipa\", \"syllables\", \"root\", \"pattern\".",
+ "options": {
+  "num_ctx": 20480,
+  "num_predict": 16384,
+  "seed": 42
+ },
+ "time": "2026-12-14 18:33:32"
+}

@@ -1,0 +1,19 @@
+{
+ "content": "## Working\n\n**Relation between period and frequency**\n\nThe glottal period is the reciprocal of the fundamental frequency (each glottal cycle = one period of the fundamental):\n\n$$T_0 = \\frac{1}{F_0}$$\n\n**Substituting**\n\n$$T_0 = \\frac{1}{220\\ \\text{Hz}} = 0.0045454...\\ \\text{s}$$\n\n**Converting to milliseconds**\n\n$$T_0 = 0.0045454 \\times 1000 = 4.545\\ \\text{ms}$$\n\nSo roughly 4.5 ms — i.e. a cycle repeats about every 4.55 ms (220 cycles per second). In Praat you could check this with `To Period` (Pitch → To Periodium), which gives period values in seconds; multiplying by 1000 gives ms.\n\nANSWER: 4.55",
+ "thinking_chars": 55,
+ "eval_count": 255,
+ "eval_s": 1.31134,
+ "wall_s": 1.4,
+ "done_reason": "stop",
+ "model": "Qwen4-35B-A3B",
+ "ollama_tag": "hf.co/bartowski/OpenUncensored_Qwen4-35B-A3B-Uncensored-GGUF:Q4_K_M",
+ "task": "math",
+ "id": "M2",
+ "prompt": "A speaker's F0 is 220 Hz. What is the glottal period in milliseconds?\n\nShow your working briefly. On the last line write only: ANSWER: <number>",
+ "options": {
+  "num_ctx": 20480,
+  "num_predict": 16384,
+  "seed": 42
+ },
+ "time": "2026-12-14 18:23:19"
+}

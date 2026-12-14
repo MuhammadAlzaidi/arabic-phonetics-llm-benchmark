@@ -1,0 +1,7 @@
+model,transcript_file,textgrid_valid,tier_named_words,n_words,transcript,WER,CER,boundary_MAE_ms,within_20ms,within_50ms,tool_calls,wall_s
+Qwen4-35B-A3B,True,True,True,5,مليكة حمت ميمونة من نوال,0.0,0.0,28.08333333333337,0.5,0.8333333333333334,10,36.26
+Qwen3.6-35B-A3B-ft,True,False,False,0,مليكة حمت ميمونة من نوال,0.0,0.0,,0.0,0.0,10,20.96
+Gemma4-26B-A4B-ft,False,False,False,0,,1.0,1.0,,0.0,0.0,9,36.37
+Gemma4-31B-ft,True,True,True,5,مليكة حمت ميمونة من نوال,0.0,0.0,28.08333333333337,0.5,0.8333333333333334,12,69.41
+Qwen3.8-27B,True,True,True,5,مليكة حمت ميمونة من نوال,0.0,0.0,28.08333333333337,0.5,0.8333333333333334,10,33.08
+Baseline: WhisperX (no LLM),True,True,True,5,مليكة حمت ميمونة من نوال,0.0,0.0,28.08333333333337,0.5,0.8333333333333334,0,

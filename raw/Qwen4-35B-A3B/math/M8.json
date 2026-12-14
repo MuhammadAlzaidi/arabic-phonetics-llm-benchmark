@@ -1,0 +1,19 @@
+{
+ "content": "## Working\n\n**Model:** Uniform tube of length *L*, closed at the glottal end (pressure antinode → flow node) and open at the lips (flow antinode). This is a **quarter‑wave resonator**, whose resonances occur at odd quarters of a wavelength:\n\n$$f_n=\\frac{(2n-1)\\,c}{4L},\\qquad n=1,2,3,\\dots$$\n\n**First formant (n = 1):**\n\n$$F_1=\\frac{c}{4L}=\\frac{350\\ \\text{m/s}}{4(0.15\\ \\text{m})}=\\frac{350}{0.6}$$\n\n$$F_1 \\approx 583.3\\ \\text{Hz}$$\n\n(Equivalently: the fundamental of the closed pipe is $c/2L = 1166.7$ Hz, and $F_1$ is its odd-harmonic first term = 583.3 Hz. Higher formants would be 3× and 5× this: 1750 Hz, 2917 Hz — the harmonic spacing $c/2L$, which is why a uniform tube gives equally spaced formants rather than the real vowel pattern.)\n\nANSWER: 583.33",
+ "thinking_chars": 323,
+ "eval_count": 430,
+ "eval_s": 2.214623,
+ "wall_s": 2.31,
+ "done_reason": "stop",
+ "model": "Qwen4-35B-A3B",
+ "ollama_tag": "hf.co/bartowski/OpenUncensored_Qwen4-35B-A3B-Uncensored-GGUF:Q4_K_M",
+ "task": "math",
+ "id": "M8",
+ "prompt": "Same uniform-tube model, but the vocal tract is 15 cm long (speed of sound 350 m/s). What is F1 in Hz?\n\nShow your working briefly. On the last line write only: ANSWER: <number>",
+ "options": {
+  "num_ctx": 20480,
+  "num_predict": 16384,
+  "seed": 42
+ },
+ "time": "2026-12-14 18:23:32"
+}

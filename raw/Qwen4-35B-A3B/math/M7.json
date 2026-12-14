@@ -1,0 +1,19 @@
+{
+ "content": "## Setting up the model\n\nA uniform tube closed at the glottis and open at the lips is a **quarter‑wave resonator** (closed–open pipe). Its resonances occur at odd quarter‑wavelengths:\n\n$$L = (2n-1)\\frac{\\lambda_n}{4}, \\qquad n = 1, 2, 3, \\dots$$\n\nso the formant frequencies are\n\n$$F_n = (2n-1)\\frac{c}{4L}$$\n\n## Working\n\n**Acoustic length:**\n$$L = 0.175\\ \\text{m}, \\qquad c = 350\\ \\text{m/s}$$\n\n**Fundamental (F₁, n = 1):**\n$$F_1 = \\frac{c}{4L} = \\frac{350}{4(0.175)} = \\frac{350}{0.7} = 500\\ \\text{Hz}$$\n\n**Second formant (n = 2, i.e. the 3rd quarter‑wave mode):**\n$$F_2 = 3 \\times \\frac{c}{4L} = 3 \\times 500 = 1500\\ \\text{Hz}$$\n\n(Equivalently: λ = 4L/3 = 0.2333 m, F₂ = 350/0.2333 = 1500 Hz.)\n\n## Note\n\nThis is exactly the value for neutral schwa / neutral vowel in this textbook parameterisation (L ≈ 17.5 cm, c ≈ 350 m/s gives F₁ ≈ 500 Hz, F₂ ≈ 1500 Hz), a useful sanity check — note also that a closed–open tube yields only **odd** multiples of c/4L, with no even‑numbered resonances.\n\nANSWER: 1500",
+ "thinking_chars": 194,
+ "eval_count": 526,
+ "eval_s": 2.738635,
+ "wall_s": 2.84,
+ "done_reason": "stop",
+ "model": "Qwen4-35B-A3B",
+ "ollama_tag": "hf.co/bartowski/OpenUncensored_Qwen4-35B-A3B-Uncensored-GGUF:Q4_K_M",
+ "task": "math",
+ "id": "M7",
+ "prompt": "Model the vocal tract as a uniform tube closed at the glottis and open at the lips, length 17.5 cm, speed of sound 350 m/s. What is F2 in Hz?\n\nShow your working briefly. On the last line write only: ANSWER: <number>",
+ "options": {
+  "num_ctx": 20480,
+  "num_predict": 16384,
+  "seed": 42
+ },
+ "time": "2026-12-14 18:23:30"
+}

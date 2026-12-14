@@ -1,0 +1,6 @@
+model,found_output,edits_proposed,correct_edits,errors_fixed,errors_total,false_edits,precision,recall,F0.5
+Qwen4-35B-A3B,True,11,11,11,13,0,1.0,0.8461538461538461,0.9649122807017543
+Qwen3.6-35B-A3B-ft,True,13,13,13,13,0,1.0,1.0,1.0
+Gemma4-26B-A4B-ft,False,60,0,0,13,60,0.0,0.0,0.0
+Gemma4-31B-ft,True,13,13,13,13,0,1.0,1.0,1.0
+Qwen3.8-27B,False,60,0,0,13,60,0.0,0.0,0.0

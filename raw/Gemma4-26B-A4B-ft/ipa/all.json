@@ -1,0 +1,19 @@
+{
+ "content": "",
+ "thinking_chars": 35108,
+ "eval_count": 16384,
+ "eval_s": 76.908489,
+ "wall_s": 77.08,
+ "done_reason": "length",
+ "model": "Gemma4-26B-A4B-ft",
+ "ollama_tag": "gemma4-26b-a4b:sft",
+ "task": "ipa",
+ "id": "all",
+ "prompt": "Transcribe each fully vowelled Modern Standard Arabic sentence into broad phonemic IPA. Transcribe each word in isolation (citation form) exactly as vowelled, keep case endings, write the glottal stop of initial hamza (including hamzat al-wasl in isolation) as ʔ, mark long vowels with ː and pharyngealised consonants with ˤ.\n\nS1: ذَهَبَ الطَّالِبُ إِلَى المَدْرَسَةِ\nS2: قَرَأَتْ مَلِيكَةُ كِتَابًا جَدِيدًا\nS3: حَمَتْ مَيْمُونَةُ نَوَالَ مِنَ البَرْدِ\nS4: يَدْرُسُ الطُّلَّابُ اللُّغَةَ العَرَبِيَّةَ\nS5: هَلْ سَمِعْتَ صَوْتَ المُعَلِّمِ\n\nReturn ONLY a JSON array in a ```json block: [{\"id\": \"S1\", \"ipa\": \"...\"}, ...]",
+ "options": {
+  "num_ctx": 20480,
+  "num_predict": 16384,
+  "seed": 42
+ },
+ "time": "2026-12-14 18:45:37"
+}

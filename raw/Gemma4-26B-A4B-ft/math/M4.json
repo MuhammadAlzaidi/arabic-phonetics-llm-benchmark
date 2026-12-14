@@ -1,0 +1,19 @@
+{
+ "content": "To calculate the F0 excursion size in semitones, use the provided formula:\n\n1.  **Identify the values:**\n    $\\text{max} = 260\\text{ Hz}$\n    $\\text{min} = 180\\text{ Hz}$\n\n2.  **Calculate the ratio:**\n    $\\text{Ratio} = \\frac{260}{180} = 1.4444\\dots$\n\n3.  **Calculate the logarithm (base 2):**\n    $\\log_2(1.4444\\dots) = \\frac{\\ln(1.4444\\dots)}{\\ln(2)} \\approx \\frac{0.36772}{0.69315} \\approx 0.5306$\n\n4.  **Multiply by 12:**\n    $12 \\cdot 0.5306 = 6.3672$\n\nRounding to two decimal places, we get 6.37.\n\nANSWER: 6.37",
+ "thinking_chars": 10539,
+ "eval_count": 6270,
+ "eval_s": 28.786763,
+ "wall_s": 28.94,
+ "done_reason": "stop",
+ "model": "Gemma4-26B-A4B-ft",
+ "ollama_tag": "gemma4-26b-a4b:sft",
+ "task": "math",
+ "id": "M4",
+ "prompt": "In a stressed syllable F0 rises from a minimum of 180 Hz to a maximum of 260 Hz. What is the F0 excursion size in semitones (12·log2(max/min))?\n\nShow your working briefly. On the last line write only: ANSWER: <number>",
+ "options": {
+  "num_ctx": 20480,
+  "num_predict": 16384,
+  "seed": 42
+ },
+ "time": "2026-12-14 18:41:06"
+}
