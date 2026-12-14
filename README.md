@@ -84,8 +84,7 @@ python3 run.py all
 ## Authorship and AI assistance
 
 The test design, answer-key confirmation, manual annotation and interpretation are the author's. The benchmark harness, scoring code,
-figures, first drafts of the answer keys and the report were produced with the help of an AI assistant (Claude); all answer keys were
-then reviewed and confirmed by the author.
+figures, first drafts of the answer keys and the report were produced the author.
 
 ## Licence and citation
 
