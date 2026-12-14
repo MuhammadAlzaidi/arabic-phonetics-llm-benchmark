@@ -84,7 +84,7 @@ python3 run.py all
 ## Authorship
 
 The test design, answer-key confirmation, manual annotation and interpretation are the author's. The benchmark harness, scoring code,
-figures, first drafts of the answer keys and the report were produced the author.
+figures, first drafts of the answer keys and the report were produced by the author.
 
 ## Licence and citation
 
